@@ -1,0 +1,260 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: url("images/10-Best-Artists-of-All-Time.jpg") no-repeat center center fixed;
+  background-size: cover;
+  color: #fff;
+}
+
+.nav-bar {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  padding: 1rem 1rem;
+  background: rgba(0, 0, 0, 0.7);
+  text-align: center;
+  backdrop-filter: blur(6px);
+}
+
+.title h1 {
+  color: #ffd700;
+  font-size: 1.8rem;
+  padding: 0.5rem 0;
+  font-weight: bold;
+}
+
+.nav-bar nav a {
+  color: #fff;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1rem;
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+.nav-bar nav a:hover {
+  text-decoration: none;
+  transform: scale(1.3);
+  color: #f0de3d;
+}
+
+.hero-text {
+  padding-top: 10rem;
+  text-align: center;
+  color: #fff;
+  background-color: rgba(0, 0, 0, 0.604);
+  text-shadow: 0 0 10px rgba(0, 0, 0, 0.8);
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.hero-text p {
+  font-size: 1.2rem;
+  color: #ddd;
+}
+
+.legend-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  padding: 3rem 1rem;
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+.legend {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  overflow: hidden;
+  width: 300px;
+  text-align: center;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+    opacity: 1;
+  transform: translateY(20px);
+  transition: all 0.6s ease-out;
+   
+}
+
+.legend:hover {
+  transform: scale(1.2);
+}
+
+.legend img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.legend-info {
+  padding: 1rem;
+}
+
+.legend-info h2 {
+  cursor: pointer;
+  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+  color: #ffd700;
+}
+
+.legend-info p.bio {
+  font-size: 1rem;
+  color: #ddd;
+  display: none;
+  transition: opacity 0.3s ease;
+}
+
+.legend-info p.bio.visible {
+  display: block;
+}
+
+.video-showcase h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #ffffff;
+    background-color: #00000095;
+    padding: 1rem;
+    border-radius: 10px;
+    width: 80%;
+    margin: 2rem auto;
+    border: 2px solid #ffd700;
+    box-shadow: 0 0 10px #ffd700;
+}
+
+.video {
+  max-width: 1200px;
+  margin: 2rem auto;
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.8);
+  border-radius: 10px;
+}
+
+.video iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+  border-radius: 10px;
+}
+
+.video-caption {
+    font-size: 1.2rem;
+  font-weight: bold;
+  color: #ffffff;
+  text-align: center;
+}
+
+
+.rollingstone-links {
+  padding: 2rem 2rem;
+  background-color: rgba(0, 0, 0, 0.367);
+  text-align: center;
+  backdrop-filter: blur(6px);
+  color: #fff;
+  text-shadow: 0 0 5px #000;
+}
+.rollingstone-links {
+  clear: both;
+  display: block;
+  width: 100%;
+}
+
+.rollingstone-links h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.rollingstone-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.rollingstone-links li {
+  margin: 1rem 0;
+}
+
+.rollingstone-links a {
+  color: #ffd700;
+  font-size: 1.1rem;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.rollingstone-links a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  text-align: center;
+  padding: 0.3rem;
+  background-color: rgba(0, 0, 0, 0.862);
+  color: #fff;
+}
+footer p {
+  margin: 0.5rem 0;
+}
+
+.socials  a {
+  margin: 0 8px;
+  text-decoration: none;
+}
+
+.socials img {
+  transition: transform 0.3s ease;
+  display: inline-block;
+}
+
+.socials img:hover {
+  transform: scale(1.5);
+}
+
+@media (max-width: 700px) {
+    .hero-text {
+    padding-top: 4rem;
+  }
+  body {
+    padding-top: 4.5rem;
+}
+  .legend-grid {
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 1rem 0.5rem;
+  }
+  .legend {
+    width: 90vw;
+    margin: 0 auto;
+  }
+  .legend img {
+    height: 180px;
+  }
+  .hero-text {
+    padding-top: 4rem;
+  }
+  .video-showcase h2,
+  .rollingstone-links h2 {
+    font-size: 1.6rem;
+    padding: 0.5rem;
+    width: 98%;
+  }
+  .video {
+    max-width: 100vw;
+    padding-bottom: 56.25%;
+  }
+  .video-caption {
+    font-size: 1rem;
+  }
+  }
+

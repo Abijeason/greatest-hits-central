@@ -1,0 +1,160 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("images/music-records.jpg") no-repeat center center/cover;
+  color: #fff;
+}
+
+.nav-bar {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  padding: 1rem 1rem;
+  background: rgba(0, 0, 0, 0.7);
+  text-align: center;
+  backdrop-filter: blur(6px);
+}
+
+.title h1 {
+  color: #ffd700;
+  font-size: 1.8rem;
+  padding: 0.5rem 0;
+  font-weight: bold;
+}
+
+.nav-bar nav a {
+  color: #fff;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1rem;
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+.nav-bar nav a:hover {
+  text-decoration: none;
+  transform: scale(1.3);
+  color: #f0de3d;
+}
+
+.hero-text {
+  padding-top: 10rem;
+  text-align: center;
+  color: #fff;
+  text-shadow: 0 0 20px rgba(0, 0, 0, 10);
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.hero-text p {
+  font-size: 1.1rem;
+  color: #ddd;
+  margin-bottom: 1.5rem;
+}
+
+.contact-form-section {
+  max-width: 600px;
+  margin: 3rem auto;
+  padding: 2rem;
+  padding-right: 3.5rem;
+  background-color: rgba(32, 32, 32, 0.729);
+  border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(255, 255, 255, 0.706);
+}
+
+form label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+}
+
+form input, form textarea {
+  width: 100%;
+  padding: 0.8rem;
+  margin-bottom: 1.5rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #333;
+  color: #fff;
+  font-size: 1rem;
+}
+
+form button {
+  background-color: #ffd700;
+  color: #000;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background-color: #8d7700;
+}
+
+.response-message {
+  font-size: 1rem;
+  margin-top: 1rem;
+  text-align: center;
+}
+
+.map-section {
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.map-section h2 {
+  margin-bottom: 1rem;
+  color: #ffd700;
+  text-shadow: #000 3px 3px 5px;
+    font-size: 2rem;
+}
+
+.map-container {
+  max-width: 900px;
+  margin: 0 auto;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.4);
+}
+
+.address {
+  text-align: center;
+  color: #ffffff;
+  font-size: 1.05rem;
+  line-height: 1.5;
+  margin-top: 1rem;
+  padding: 0 1rem;
+
+}
+
+footer {
+  background-color: #111111b4;
+  text-align: center;
+  padding: 1rem;
+  line-height: 1.8rem;
+  color: #e1e1e1;
+}
+
+@media (max-width: 700px) {
+  .contact-form-section {
+    max-width: 92vw;
+    padding: 1rem 0.8rem;
+    padding-right: 0.9rem;
+  }
+  .hero-text h1 {
+    font-size: 2rem;
+  }
+  .hero-text p {
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="icon" href="images/SVG/music.svg" >
+  <title>Music Legends - Greatest Hits Central</title>
+  <link rel="stylesheet" href="artistpage.css" />
+</head>
+<body>
+
+  <header>
+  <div class="nav-bar">
+    <div class="title">
+      <h1>Greatest Hits Central</h1>
+    </div>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="artists.html">Artists</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+  </header>
+
+  <main>
+    <div class="hero-text">
+      <h1>🎤 Music Legends</h1>
+      <p>Discover five of the most iconic artists who changed music forever.</p>
+    </div>
+    <section class="legend-grid"> 
+<section class="legend-grid"> 
+  
+  <div class="legend">
+    <img src="images/Artists/MJ.jpg" alt="Michael Jackson">
+    <div class="legend-info">
+      <h2 onclick="toggleBio(this)">Michael Jackson</h2>
+      <p class="bio">Known as the King of Pop, Michael Jackson redefined performance and music video art with hits like “Billie Jean” and “Thriller”.</p>
+    </div>
+  </div>
+
+  <div class="legend">
+    <img src="images/Artists/Queen.jpeg" alt="Queen">
+    <div class="legend-info">
+      <h2 onclick="toggleBio(this)">Queen</h2>
+      <p class="bio">Fronted by Freddie Mercury, Queen revolutionized rock with theatrical performances and genre-blending hits like “Bohemian Rhapsody”.</p>
+    </div>
+  </div>
+
+  <div class="legend">
+    <img src="images/Artists/the beatles.webp" alt="The Beatles">
+    <div class="legend-info">
+      <h2 onclick="toggleBio(this)">The Beatles</h2>
+      <p class="bio">The Beatles reshaped modern music with innovative songwriting and timeless hits like “Let It Be”, “Hey Jude”, and “Yesterday”.</p>
+    </div>
+  </div>
+
+  <div class="legend">
+    <img src="images/Artists/elvis presley.jpg" alt="Elvis Presley">
+    <div class="legend-info">
+      <h2 onclick="toggleBio(this)">Elvis Presley</h2>
+      <p class="bio">The King of Rock and Roll, Elvis brought rock into the mainstream with unforgettable hits and electrifying performances.</p>
+    </div>
+  </div>
+
+  <div class="legend">
+    <img src="images/Artists/Led Zeppelin.webp" alt="Led Zeppelin">
+    <div class="legend-info">
+      <h2 onclick="toggleBio(this)">Led Zeppelin</h2>
+      <p class="bio">Famous for their epic sound and mystical lyrics, Led Zeppelin created timeless classics like “Stairway to Heaven”.</p>
+    </div>
+  </div>
+
+</section>
+
+<section class="video-showcase">
+  <h2>🎬 Must-Watch: 20 Greatest Performances of All Time</h2>
+
+  <div class="video">
+    <iframe src="https://www.youtube.com/embed/yxURjzEUcrI?autoplay=1&mute=1&loop=1&playlist=yxURjzEUcrI"
+    title="20 Greatest Performances of All Time" allow="autoplay" allowfullscreen>
+</iframe>
+  </div>
+  <p class="video-caption"><i>Watch 20 of the most iconic live performances in music history, all in one video.</i></p>
+</section>
+
+<section class="rollingstone-links">
+  <h2>🎧 More from Rolling Stone</h2>
+  <p>Explore official rankings and deep dives into music history by Rolling Stone:</p>
+
+  <ul>
+    <li><a href="https://www.rollingstone.com/music/music-lists/best-songs-of-all-time-1224767/" target="_blank">
+      🔗 Top 100 Greatest Songs of All Time
+    </a></li>
+
+    <li><a href="https://www.rollingstone.com/music/music-lists/100-greatest-artists-147446/" target="_blank">
+      🔗 Top 100 Artists of All Time
+    </a></li>
+
+    <li><a href="https://www.rollingstone.com/music/music-lists/500-greatest-albums-of-all-time-156826/" target="_blank">
+      🔗 Top 100 Albums of All Time
+    </a></li>
+  </ul>
+</section>
+
+  </main>
+
+  <footer>
+        <p>Connect with us:</p>
+        <div class="socials">
+          <a href="https://www.facebook.com" target="_blank" >
+            <img src="images/SVG/facebook.svg" alt="Facebook Logo" width="30" height="30">
+        </a>
+        <a href="https://www.instagram.com" target="_blank" >
+            <img src="images/SVG/instagram.svg" alt="Instagram Logo" width="30" height="30">
+        </a>
+    </div>
+    <p>&copy; 2025 Greatest Hits Central</p>
+  </footer>
+
+  <script>
+// Function to toggle visibility of artist bios    
+function toggleBio(heading) {
+  let allBios = document.querySelectorAll(".bio"); 
+  let bio = heading.nextElementSibling; 
+
+  if (bio.classList.contains("visible")) { 
+    bio.classList.remove("visible"); 
+  } else {
+    allBios.forEach(bio => bio.classList.remove("visible")); 
+    bio.classList.add("visible"); 
+  }
+}
+
+</script>
+</body>
+</html>
